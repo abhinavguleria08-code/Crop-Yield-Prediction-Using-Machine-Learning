@@ -30,3 +30,12 @@ Streamlit will show a local address in the terminal and usually open it in your 
 - `requirements.txt` — Python packages needed to run the app.
 
 The notebook uses `GradientBoostingRegressor`. It does not define a voting model, so the app follows the model actually present in the notebook.
+
+
+## Author
+
+Abhinav Guleria and abhinavguleria08-code
+
+## Live Demo
+
+You can access my demo from here - https://crop-yield-prediction-using-machine-learning-ks7ow94tgm73g7icc.streamlit.app/
